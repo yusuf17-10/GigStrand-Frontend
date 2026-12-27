@@ -59,7 +59,7 @@ export default function Register() {
         <section className="auth-story">
           <p className="eyebrow">GOOD PEOPLE, GOOD WORK</p>
           <h2>Start with one good connection.</h2>
-          <p>GigThread brings nearby workers together with people and businesses that need a hand.</p>
+          <p>GigStrand brings nearby workers together with people and businesses that need a hand.</p>
           <ul className="auth-points">
             <li><span>✓</span> Pick the account that suits you</li>
             <li><span>✓</span> Share only the details you need</li>
@@ -71,7 +71,7 @@ export default function Register() {
           <div className="auth-heading">
             <p className="eyebrow">LET’S GET YOU STARTED</p>
             <h1>Create your account</h1>
-            <p>Choose how you’d like to use GigThread.</p>
+            <p>Choose how you’d like to use GigStrand.</p>
           </div>
           <Banner message={error} />
           <form className="form" onSubmit={onSubmit}>

@@ -116,7 +116,7 @@ function LandingPage() {
           <div className="spotlight-grid">
             <article className="spotlight-card spotlight-green"><span className="spotlight-number">01</span><div><h3>For workers</h3><p>Choose a nearby shift that fits your day.</p><Link to="/register?role=worker">Find your next shift <span aria-hidden="true">→</span></Link></div></article>
             <article className="spotlight-card spotlight-coral"><span className="spotlight-number">02</span><div><h3>For hirers</h3><p>Get help with a home task or a busy workday.</p><Link to="/register?role=owner">Post a short job <span aria-hidden="true">→</span></Link></div></article>
-            <article className="spotlight-card spotlight-lilac"><span className="spotlight-number">03</span><div><h3>For the community</h3><p>Keep good work and good people close.</p><Link to="/register">Join GigThread <span aria-hidden="true">→</span></Link></div></article>
+            <article className="spotlight-card spotlight-lilac"><span className="spotlight-number">03</span><div><h3>For the community</h3><p>Keep good work and good people close.</p><Link to="/register">Join GigStrand <span aria-hidden="true">→</span></Link></div></article>
           </div>
         </section>
       </div>
