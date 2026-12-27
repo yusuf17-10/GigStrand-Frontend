@@ -29,10 +29,10 @@ function Home() {
 
 function LandingPage() {
   const categories = [
-    { icon: 'retail', name: 'Shop shifts', detail: 'Extra hands for a busy local business' },
+    { icon: 'retail', name: 'Shop shifts', detail: 'Cover a busy local shift' },
     { icon: 'home', name: 'Home moving', detail: 'Help packing, lifting, and shifting household items' },
     { icon: 'packing', name: 'Stock & pack', detail: 'Get orders ready and shelves set' },
-    { icon: 'help', name: 'One-off help', detail: 'Extra hands for everyday tasks and events' },
+    { icon: 'help', name: 'One-off help', detail: 'Quick help with everyday tasks and events' },
   ];
 
   return (
@@ -41,7 +41,7 @@ function LandingPage() {
         <section className="hero">
           <div className="hero-copy">
             <p className="eyebrow"><span className="eyebrow-dot" /> LOCAL WORK, CLOSE TO HOME</p>
-            <h1>Extra hands for the hours that matter.</h1>
+            <h1>Find local work. Find the help you need.</h1>
             <p className="hero-lede">
               Find a short shift nearby, or find the right person for a personal task or busy workday.
             </p>
@@ -53,7 +53,7 @@ function LandingPage() {
           </div>
 
           <div className="hero-art" aria-hidden="true">
-            <div className="art-orbit"><img src="/favicon.png" alt="EXTRA HANDS logo" width="1280" height="1280" /></div>
+            <div className="art-orbit"><img src="/favicon.png" alt="" width="1280" height="1280" /></div>
             <div className="shift-card">
               <span className="shift-card-kicker"><span /> EXAMPLE SHORT SHIFT</span>
               <strong>Home moving helper</strong>
@@ -97,7 +97,7 @@ function LandingPage() {
           <aside className="promo-card">
             <span className="promo-kicker">FOR PEOPLE & BUSINESSES</span>
             <div className="promo-content">
-              <img className="promo-mark" src="/favicon.png" alt="EXTRA HANDS logo" width="1280" height="1280" />
+              <img className="promo-mark" src="/favicon.png" alt="" width="1280" height="1280" />
               <h2>When a little help makes a big day.</h2>
               <p>Meet the people and local businesses that make your community go.</p>
               <Link className="promo-link" to="/register">Get started <span aria-hidden="true">→</span></Link>
@@ -109,14 +109,14 @@ function LandingPage() {
           <div className="section-heading">
             <div>
               <p className="eyebrow">SMALL SHIFTS, REAL IMPACT</p>
-              <h2>There’s room for an extra hand.</h2>
+              <h2>Small gigs make a big difference.</h2>
             </div>
             <p>Whether you’re picking up hours or sharing the workload, start right here.</p>
           </div>
           <div className="spotlight-grid">
             <article className="spotlight-card spotlight-green"><span className="spotlight-number">01</span><div><h3>For workers</h3><p>Choose a nearby shift that fits your day.</p><Link to="/register?role=worker">Find your next shift <span aria-hidden="true">→</span></Link></div></article>
             <article className="spotlight-card spotlight-coral"><span className="spotlight-number">02</span><div><h3>For hirers</h3><p>Get help with a home task or a busy workday.</p><Link to="/register?role=owner">Post a short job <span aria-hidden="true">→</span></Link></div></article>
-            <article className="spotlight-card spotlight-lilac"><span className="spotlight-number">03</span><div><h3>For the community</h3><p>Keep good work and good people close.</p><Link to="/register">Join EXTRA HANDS <span aria-hidden="true">→</span></Link></div></article>
+            <article className="spotlight-card spotlight-lilac"><span className="spotlight-number">03</span><div><h3>For the community</h3><p>Keep good work and good people close.</p><Link to="/register">Join GigThread <span aria-hidden="true">→</span></Link></div></article>
           </div>
         </section>
       </div>

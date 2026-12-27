@@ -93,7 +93,8 @@ button { cursor: pointer; }
   text-decoration: none;
 }
 
-.brand-logo { display: block; width: 210px; height: auto; }
+.brand-logo { display: block; width: 42px; height: 42px; flex: 0 0 42px; object-fit: contain; }
+.brand-name { margin-left: 10px; color: var(--ink); font-size: 1.45rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
 
 .main-nav {
   display: flex;
@@ -157,8 +158,9 @@ p { margin-bottom: 10px; }
   font-size: 0.82rem;
 }
 
-.footer-brand { display: inline-flex; align-items: center; flex: 0 0 auto; text-decoration: none; }
-.footer-logo { display: block; width: 180px; height: auto; }
+.footer-brand { display: inline-flex; align-items: center; gap: 9px; flex: 0 0 auto; text-decoration: none; }
+.footer-logo { display: block; width: 36px; height: 36px; object-fit: contain; }
+.footer-brand-name { color: var(--ink); font-size: 1.2rem; font-weight: 800; letter-spacing: -0.035em; }
 .site-footer div { display: flex; gap: 18px; }
 .site-footer a:not(.footer-brand) { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--green); }
@@ -440,7 +442,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 @media (max-width: 980px) {
   .header-inner { gap: 16px; }
-  .brand-logo { width: 190px; }
+  .brand-logo { width: 38px; height: 38px; flex-basis: 38px; }
   .main-nav { gap: 0; }
   .main-nav a { padding: 0 10px; font-size: 0.83rem; }
   .user-chip > span:last-child { display: none; }
@@ -453,7 +455,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 @media (max-width: 760px) {
   .header-inner { width: min(100% - 32px, 600px); min-height: 70px; flex-wrap: wrap; gap: 0 14px; padding: 12px 0; }
-  .brand-logo { width: clamp(150px, 47vw, 185px); }
+  .brand-logo { width: 36px; height: 36px; flex-basis: 36px; }
   .main-nav { order: 3; width: 100%; min-height: 43px; overflow-x: auto; margin: 7px 0 -12px; border-top: 1px solid rgba(28, 37, 35, 0.1); }
   .main-nav a { min-height: 42px; padding: 0 12px; white-space: nowrap; }
   .main-nav a.active::after { right: 12px; left: 12px; }

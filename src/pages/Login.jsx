@@ -64,7 +64,7 @@ export default function Login() {
             </Field>
             <button className="btn auth-submit" type="submit" disabled={busy}>{busy ? 'Logging in…' : 'Log in'} <span aria-hidden="true">→</span></button>
           </form>
-          <p className="switch">New to EXTRA HANDS? <Link to="/register">Create an account</Link></p>
+          <p className="switch">New to GigThread? <Link to="/register">Create an account</Link></p>
         </section>
       </div>
     </Layout>
