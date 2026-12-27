@@ -3,7 +3,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://extra-hands-backend-pmxw.vercel.app/api/:path*"
+      "destination": "https://gig-strand-backend.vercel.app/api/:path*"
     },
     {
       "source": "/(.*)",
